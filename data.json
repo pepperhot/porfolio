@@ -2,7 +2,7 @@
   "github": {
     "user": "pepperhot",
     "url": "https://github.com/pepperhot",
-    "public_repos": 7,
+    "public_repos": 8,
     "followers": 5,
     "following": 5,
     "stars": 2,
@@ -25,10 +25,10 @@
       }
     ],
     "latest": {
-      "name": "cyber-hunt-toolkit",
-      "url": "https://github.com/pepperhot/cyber-hunt-toolkit",
-      "description": "Flotte de subagents (Claude Code) pour la chasse de vulnerabilites sur programmes bug bounty autorises — scope-gated, preuve minimale non destructive. Agents + methodes, sans donnees de programmes.",
-      "updated": "2026-11-10T11:29:43Z"
+      "name": "rustyfiles",
+      "url": "https://github.com/pepperhot/rustyfiles",
+      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+      "updated": "2026-12-15T16:58:26Z"
     }
   },
   "htb": {
@@ -113,5 +113,5 @@
     ],
     "note": "Mise à jour manuelle — pas d'API publique gratuite."
   },
-  "updated_at": "2026-12-15T12:13:49+00:00"
+  "updated_at": "2026-12-15T18:11:40+00:00"
 }
