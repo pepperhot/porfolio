@@ -28,31 +28,24 @@
       "name": "rustyfiles",
       "url": "https://github.com/pepperhot/rustyfiles",
       "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-      "updated": "2026-12-15T16:58:26Z"
+      "updated": "2026-12-15T16:58:21Z"
     }
   },
   "htb": {
     "user": "pepperschool",
     "url": "https://app.hackthebox.com/users/2773432",
     "user_id": 2773432,
-    "rank": "Skilled",
-    "rank_text": "NOOB",
-    "level": 37,
-    "level_xp": "186/873",
-    "grade": "2/3",
+    "rank": "Script Kiddie",
+    "rank_text": "Script Kiddie",
     "country": "France",
-    "points": 0,
-    "user_owns": 4,
-    "system_owns": 4,
-    "sherlocks": 3,
-    "challenges": 8,
-    "streak_weeks": 3,
-    "joined": "Oct 2025",
+    "user_owns": 13,
+    "system_owns": 13,
     "recent": [
-      "Blue",
-      "Cap",
-      "Bashed"
-    ]
+      "Forest",
+      "Cohortes",
+      "Sauna"
+    ],
+    "note": "Compte personnel. Formateur Hack The Box Enterprise à Ynov Campus (20 étudiants B2 à M2)."
   },
   "rootme": {
     "user": "pepperhot",
@@ -84,7 +77,7 @@
         "name": "App - Script",
         "points": 30,
         "solved": 3,
-        "total": 33
+        "total": 29
       },
       {
         "name": "Programmation",
@@ -113,5 +106,29 @@
     ],
     "note": "Mise à jour manuelle — pas d'API publique gratuite."
   },
-  "updated_at": "2026-12-16T18:08:13+00:00"
+  "formations": [
+    {
+      "name": "CJCA",
+      "label": "Parcours Junior Cybersecurity Analyst terminé — examen CJCA envisagé en 2027",
+      "percent": 100,
+      "url": ""
+    },
+    {
+      "name": "Cyberini",
+      "label": "cybersécurité — Cyberini",
+      "grade": "Cyber Ingénieur",
+      "url": "https://cyberini.com"
+    }
+  ],
+  "achievements": [
+    "6 rapports fermés sur YesWeHack (compte professionnel), dont une injection de code critique 9,8 résolue",
+    "Formateur Hack The Box à Ynov Campus — 20 étudiants de B2 à M2",
+    "Infrastructure réseau d'un centre de santé construite de zéro (28 postes, 6 VLAN)"
+  ],
+  "updated_at": "2026-12-16T21:47:04+00:00",
+  "yeswehack": {
+    "user": "pepperhot",
+    "reports_valid": 6,
+    "url": "https://www.yeswehack.com/"
+  }
 }

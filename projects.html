@@ -57,7 +57,7 @@
                         </div>
                         <div class="card-content">
                             <h3>YHACK — AUDIT WEB</h3>
-                            <p>Scanner de vulnérabilités web automatisé (DAST) : SQLi, XSS, SSTI, brute-force. Node.js + Puppeteer + Docker. <em>(projet cybersécurité)</em></p>
+                            <p>Scanner de vulnérabilités web automatisé (DAST), utilisé sur cibles autorisées uniquement : SQLi, XSS, SSTI, tests d'authentification. Node.js + Puppeteer + Docker. <em>(projet cybersécurité)</em></p>
                             <div class="card-actions">
                                 <button class="small-cyber-btn open-modal-btn" data-target="modal-yhack">Détails</button>
                                 <a class="icon-link" href="https://github.com/pepperhot/Yhack" target="_blank" rel="noopener">Code ↗</a>
@@ -219,12 +219,12 @@
                 <div class="modal-body">
                     <p><strong>Description :</strong> Scanner de vulnérabilités web automatisé (DAST) capable d'auditer la sécurité des sites en temps réel.</p>
                     
-                    <h3>🛡️ Modules d'Attaque :</h3>
+                    <h3>🛡️ Modules de test (cibles autorisées uniquement) :</h3>
                     <ul class="modal-list">
                         <li><strong>Injection SQL :</strong> Fuzzing paramétrique et détection d'erreurs SGBD.</li>
                         <li><strong>XSS & RCE :</strong> Payloads polyglottes pour tester la réflexion.</li>
                         <li><strong>SSTI :</strong> Injection de templates via Puppeteer.</li>
-                        <li><strong>Brute-Force :</strong> Attaque dictionnaire intelligente.</li>
+                        <li><strong>Tests d'authentification :</strong> robustesse des mots de passe et verrouillage de compte, sur périmètre autorisé.</li>
                         <li><strong>Reconnaissance :</strong> Scan de ports et énumération.</li>
                     </ul>
                 </div>
@@ -235,7 +235,7 @@
                     <p><strong>Workflow d'audit</strong></p>
                     <ul class="modal-list">
                         <li>1. Entrez l'URL cible</li>
-                        <li>2. Sélectionnez les modules d'attaque</li>
+                        <li>2. Sélectionnez les modules de test</li>
                         <li>3. Analysez les résultats</li>
                     </ul>
                 </div>
