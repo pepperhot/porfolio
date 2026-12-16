@@ -65,9 +65,12 @@ def update_github(data: dict) -> None:
 
     top_langs = sorted(langs.items(), key=lambda kv: kv[1], reverse=True)[:6]
 
+    # Les forks (ex. préparation d'une PR) ne sont pas les projets de Lucas :
+    # ils ne doivent apparaître ni dans le compteur ni en "dernier push".
+    own_repos = [r for r in repos if not r.get("fork")]
     latest = None
-    if repos:
-        first = repos[0]
+    if own_repos:
+        first = own_repos[0]
         latest = {
             "name": first.get("name"),
             "url": first.get("html_url"),
@@ -78,7 +81,7 @@ def update_github(data: dict) -> None:
     data["github"] = {
         "user": GH_USER,
         "url": f"https://github.com/{GH_USER}",
-        "public_repos": user.get("public_repos", 0),
+        "public_repos": len(own_repos),
         "followers": user.get("followers", 0),
         "following": user.get("following", 0),
         "stars": stars,

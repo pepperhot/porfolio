@@ -2,7 +2,7 @@
   "github": {
     "user": "pepperhot",
     "url": "https://github.com/pepperhot",
-    "public_repos": 8,
+    "public_repos": 7,
     "followers": 5,
     "following": 5,
     "stars": 2,
@@ -25,10 +25,10 @@
       }
     ],
     "latest": {
-      "name": "rustyfiles",
-      "url": "https://github.com/pepperhot/rustyfiles",
-      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-      "updated": "2026-12-15T16:58:21Z"
+      "name": "porfolio",
+      "url": "https://github.com/pepperhot/porfolio",
+      "description": "",
+      "updated": "2026-12-16T22:24:00Z"
     }
   },
   "htb": {
