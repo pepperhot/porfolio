@@ -2,7 +2,7 @@
   "github": {
     "user": "pepperhot",
     "url": "https://github.com/pepperhot",
-    "public_repos": 7,
+    "public_repos": 8,
     "followers": 5,
     "following": 5,
     "stars": 2,
@@ -12,11 +12,11 @@
         "count": 3
       },
       {
-        "name": "HTML",
-        "count": 1
+        "name": "C++",
+        "count": 2
       },
       {
-        "name": "C++",
+        "name": "HTML",
         "count": 1
       },
       {
@@ -25,10 +25,10 @@
       }
     ],
     "latest": {
-      "name": "cyber-hunt-toolkit",
-      "url": "https://github.com/pepperhot/cyber-hunt-toolkit",
-      "description": "Flotte de subagents (Claude Code) pour la chasse de vulnerabilites sur programmes bug bounty autorises — scope-gated, preuve minimale non destructive. Agents + methodes, sans donnees de programmes.",
-      "updated": "2026-11-10T11:29:43Z"
+      "name": "PassReset-BootKey",
+      "url": "https://github.com/pepperhot/PassReset-BootKey",
+      "description": "Cle USB bootable WinPE de reinitialisation des mots de passe Windows — reverse de Lazesoft, moteur SAM natif C++ + GUI Win32. PRs bienvenues.",
+      "updated": "2026-12-17T21:45:44Z"
     }
   },
   "htb": {
@@ -125,7 +125,7 @@
     "Formateur Hack The Box à Ynov Campus — 20 étudiants de B2 à M2",
     "Infrastructure réseau d'un centre de santé construite de zéro (28 postes, 6 VLAN)"
   ],
-  "updated_at": "2026-12-17T18:07:24+00:00",
+  "updated_at": "2026-12-18T00:18:41+00:00",
   "yeswehack": {
     "user": "pepperhot",
     "reports_valid": 6,
