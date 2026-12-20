@@ -28,7 +28,7 @@
       "name": "PassReset-BootKey",
       "url": "https://github.com/pepperhot/PassReset-BootKey",
       "description": "Cle USB bootable WinPE de reinitialisation des mots de passe Windows — reverse de Lazesoft, moteur SAM natif C++ + GUI Win32. PRs bienvenues.",
-      "updated": "2026-12-17T21:45:44Z"
+      "updated": "2026-12-19T19:14:50Z"
     }
   },
   "htb": {
@@ -125,7 +125,7 @@
     "Formateur Hack The Box à Ynov Campus — 20 étudiants de B2 à M2",
     "Infrastructure réseau d'un centre de santé construite de zéro (28 postes, 6 VLAN)"
   ],
-  "updated_at": "2026-12-19T18:07:26+00:00",
+  "updated_at": "2026-12-20T00:19:14+00:00",
   "yeswehack": {
     "user": "pepperhot",
     "reports_valid": 6,
